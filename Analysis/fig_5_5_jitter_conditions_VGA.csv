@@ -1,0 +1,42 @@
+dataset,distance_mm,height_um,jitter_um,n
+T7 – pendulum / raised floor,8000.0,0.0,88.82597960605936,10
+T7 – pendulum / raised floor,8000.0,2000.0,160.63232039291626,10
+T7 – pendulum / raised floor,8000.0,4000.0,75.2805419641918,10
+T7 – pendulum / raised floor,8000.0,6000.0,80.82474612631714,10
+T7 – pendulum / raised floor,8000.0,8000.0,58.54895730364983,10
+T7 – pendulum / raised floor,8000.0,10000.0,78.92395400325194,10
+T7 – pendulum / raised floor,13000.0,0.0,187.20362259337722,10
+T7 – pendulum / raised floor,13000.0,2000.0,122.40158137159105,10
+T7 – pendulum / raised floor,13000.0,4000.0,124.5121089815794,10
+T7 – pendulum / raised floor,13000.0,6000.0,296.5583114700297,10
+T7 – pendulum / raised floor,13000.0,8000.0,113.5679289199566,10
+T7 – pendulum / raised floor,13000.0,10000.0,223.68613257332683,10
+T8 – stationary / raised floor,5000.0,0.0,46.36391283309379,10
+T8 – stationary / raised floor,5000.0,2000.0,40.455367056576605,10
+T8 – stationary / raised floor,5000.0,4000.0,15.366576281037199,10
+T8 – stationary / raised floor,5000.0,6000.0,22.828012633045336,10
+T8 – stationary / raised floor,5000.0,8000.0,47.40592862016241,10
+T8 – stationary / raised floor,5000.0,10000.0,34.360709145835095,10
+T8 – stationary / raised floor,5000.0,12000.0,58.54895730364982,10
+T8 – stationary / raised floor,5000.0,14000.0,55.3314485130297,10
+T8 – stationary / raised floor,5000.0,16000.0,36.20687604859462,10
+T8 – stationary / raised floor,8000.0,0.0,19.974511053914668,10
+T8 – stationary / raised floor,8000.0,2000.0,64.81909572991762,10
+T8 – stationary / raised floor,8000.0,4000.0,13.076386982042303,10
+T8 – stationary / raised floor,8000.0,6000.0,26.152773964084606,10
+T8 – stationary / raised floor,8000.0,8000.0,23.702964310081207,10
+T8 – stationary / raised floor,8000.0,10000.0,29.791431109784437,10
+T8 – stationary / raised floor,8000.0,12000.0,27.958491396384684,10
+T8 – stationary / raised floor,8000.0,14000.0,40.354606334596326,10
+T8 – stationary / raised floor,8000.0,16000.0,29.100120468110198,10
+T9 – pendulum / concrete,2000.0,0.0,2.612582464621527,200
+T9 – pendulum / concrete,3000.0,0.0,3.9929037435953068,200
+T9 – pendulum / concrete,4000.0,0.0,7.164335538878801,200
+T9 – pendulum / concrete,5000.0,0.0,8.974166987733115,200
+T9 – pendulum / concrete,6000.0,0.0,11.837361844552174,200
+T9 – pendulum / concrete,7000.0,0.0,14.612636621445652,200
+T9 – pendulum / concrete,8000.0,0.0,16.546936687265205,200
+T9 – pendulum / concrete,9000.0,0.0,21.96966661199315,200
+T9 – pendulum / concrete,10000.0,0.0,22.689172290646045,200
+T9 – pendulum / concrete,11000.0,0.0,29.980504109796694,200
+T9 – pendulum / concrete,12000.0,0.0,32.16098758896706,200

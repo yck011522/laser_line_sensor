@@ -1,0 +1,8 @@
+Resolution,Width,Height,SourceDataset
+QQVGA,160,120,dataset_T1.csv
+HQVGA,240,160,dataset_T1.csv
+QVGA,320,240,dataset_T1.csv
+VGA,640,480,dataset_T1.csv
+SVGA,800,600,dataset_T1.csv
+XGA,1024,768,dataset_T1.csv
+WQXGA2,2592,1944,dataset_T1.csv
